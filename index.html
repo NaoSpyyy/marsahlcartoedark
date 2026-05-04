@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESPOSTA FORMAL À PROPOSTA MC&D-OPS-047</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f0e8;
+            color: #1a1a1a;
+            font-family: 'Crimson Text', Georgia, 'Times New Roman', serif;
+            min-height: 100vh;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        .document-container {
+            max-width: 850px;
+            width: 100%;
+            background: #faf8f3;
+            border: 1px solid #c4b8a0;
+            padding: 60px 70px;
+            position: relative;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .classified-stamp {
+            position: absolute;
+            top: 25px;
+            right: 30px;
+            border: 2px solid #8B0000;
+            color: #8B0000;
+            font-family: 'Crimson Text', Georgia, serif;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 6px 14px;
+            transform: rotate(-12deg);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 45px;
+            border-bottom: 2px solid #2c2c2c;
+            padding-bottom: 30px;
+        }
+
+        .header h1 {
+            font-family: 'Crimson Text', Georgia, serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: #1a1a1a;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .header .subtitle {
+            font-size: 13px;
+            color: #444;
+            letter-spacing: 1.5px;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+
+        .header .recipient {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 4px;
+            font-style: italic;
+        }
+
+        .header .ref {
+            font-size: 11px;
+            color: #666;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+
+        .header .date {
+            font-size: 11px;
+            color: #666;
+            margin-top: 6px;
+            font-weight: 600;
+        }
+
+        .section {
+            margin-bottom: 28px;
+            position: relative;
+        }
+
+        .section-number {
+            font-family: 'Crimson Text', Georgia, serif;
+            color: #1a1a1a;
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .section p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #222;
+            text-align: justify;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 8px;
+        }
+
+        .section ul li {
+            font-size: 13.5px;
+            line-height: 1.9;
+            color: #333;
+            padding-left: 18px;
+            position: relative;
+        }
+
+        .section ul li::before {
+            content: '—';
+            position: absolute;
+            left: 0;
+            color: #666;
+        }
+
+        .verdict {
+            border: 1.5px solid #8B0000;
+            padding: 25px 30px;
+            margin: 35px 0;
+            background: rgba(139, 0, 0, 0.03);
+        }
+
+        .verdict-title {
+            font-family: 'Crimson Text', Georgia, serif;
+            font-size: 16px;
+            color: #8B0000;
+            text-align: center;
+            margin-bottom: 18px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .verdict p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+
+        .verdict p:last-child {
+            margin-bottom: 0;
+        }
+
+        .signature-section {
+            margin-top: 55px;
+            text-align: center;
+        }
+
+        .signature-section .org-name {
+            font-family: 'Crimson Text', Georgia, serif;
+            font-size: 15px;
+            color: #1a1a1a;
+            letter-spacing: 2px;
+            margin-bottom: 4px;
+            font-weight: 700;
+        }
+
+        .signature-section .role {
+            font-size: 12px;
+            color: #555;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .signature-img {
+            max-width: 220px;
+            height: auto;
+            margin: 8px auto;
+            display: block;
+        }
+
+        .signed-by {
+            font-size: 13px;
+            color: #444;
+            margin-top: 8px;
+            letter-spacing: 0.5px;
+            font-weight: 600;
+        }
+
+        .footer-line {
+            border-top: 1px solid #c4b8a0;
+            margin-top: 45px;
+            padding-top: 12px;
+            text-align: center;
+        }
+
+        .footer-line p {
+            font-size: 9px;
+            color: #888;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        @media print {
+            body {
+                background: #fff;
+                padding: 0;
+            }
+            .document-container {
+                box-shadow: none;
+                border: 1px solid #999;
+            }
+        }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <div class="document-container">
+        <div class="classified-stamp">Classificado</div>
+
+        <div class="header">
+            <h1>Resposta Formal à Proposta MC&D-OPS-047</h1>
+            <div class="subtitle">Fundação SCP — Alto Comando Administrativo</div>
+            <div class="subtitle">Diretoria Administrativa (AD) — Fundação SCP</div>
+            <div class="recipient">Destinatário: Marshall, Carter & Dark Ltd.</div>
+            <div class="ref">Referência: MC&D-OPS-047</div>
+            <div class="date">Data: 04/05/2026</div>
+        </div>
+
+        <div class="section">
+            <div class="section-number">1. Declaração de Aceitação</div>
+            <p>A Diretoria Administrativa formaliza a aceitação condicional, limitada e revogável da proposta operacional apresentada, nos termos e restrições abaixo estabelecidos.</p>
+        </div>
+
+        <div class="section">
+            <div class="section-number">2. Contenção &amp; Protocolos</div>
+            <p>A proposta é aceita sob as seguintes condições:</p>
+            <ul>
+                <li>Foco destinado ao Departamento Científico.</li>
+                <li>Ativação exclusivamente mediante solicitação formal</li>
+                <li>Aplicação restrita a casos previamente aprovados</li>
+                <li>Supervisão integral da Fundação durante todas as etapas</li>
+                <li>Revisões de protocolo sujeitas à validação interna obrigatória</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-number">3. Tecnologia</div>
+            <p>Aceitação concedida de forma controlada:</p>
+            <ul>
+                <li>Prototipagem e testes limitados a ambientes autorizados</li>
+                <li>Definição prévia de escopo, limites e objetivos</li>
+                <li>Monitoramento contínuo e análise técnica obrigatória</li>
+                <li>Proibição de uso operacional sem validação interna.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-number">4. Descomissionamento</div>
+            <p>Aceito com restrições críticas:</p>
+            <ul>
+                <li>Avaliação preliminar obrigatória pela Fundação</li>
+                <li>Aprovação expressa da Administração antes de qualquer ação</li>
+                <li>Execução supervisionada em todas as fases</li>
+                <li>Direito de interrupção imediata a qualquer momento</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-number">5. Modelo Operacional</div>
+            <p>O modelo proposto é aceito conforme:</p>
+            <ul>
+                <li>Ausência de base permanente</li>
+                <li>Presença limitada a pessoal credenciado</li>
+                <li>Acesso exclusivamente sob agendamento</li>
+                <li>Uso de agentes armados da Marshall apenas com permissão formal designado ao Alto Comando Administrativo</li>
+                <li>Robôs da Marshall devem obedecer ao Alto Comando da Força Tarefa Móvel, incluindo o início de atividades deles, como escoltas e patrulhas</li>
+                <li>Utilização de espaço técnico apenas quando autorizado</li>
+                <li>Operações tratadas de forma independente e contratual</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-number">6. Garantias e Conformidade</div>
+            <p>As garantias apresentadas são reconhecidas como vinculantes, incluindo:</p>
+            <ul>
+                <li>Conformidade com diretrizes da instalação</li>
+                <li>Atuação não hostil</li>
+                <li>Transparência operacional</li>
+                <li>Direito irrestrito da Fundação de encerrar atividades</li>
+                <li>Sigilo absoluto sobre as atividades da fundação com GdIs ou Pessoal com credencial não autorizado</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-number">7. Controle e Auditoria</div>
+            <ul>
+                <li>Todas as atividades deverão gerar registros completos e auditáveis</li>
+                <li>A Fundação poderá conduzir auditorias a qualquer momento</li>
+                <li>Nenhuma atividade poderá ocorrer sem ciência da Administração</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <div class="section-number">8. Responsabilidade</div>
+            <p>Marshall, Carter &amp; Dark Ltd. assume responsabilidade integral por quaisquer efeitos diretos ou indiretos decorrentes de suas operações.</p>
+        </div>
+
+        <div class="section">
+            <div class="section-number">9. Natureza do Acordo</div>
+            <p>O presente aceite não constitui aliança permanente, sendo estritamente operacional, limitado ao escopo definido e passível de revogação imediata.</p>
+        </div>
+
+        <div class="verdict">
+            <div class="verdict-title">Veredito Final</div>
+            <p>A proposta MC&D-OPS-047 é aprovada em caráter estritamente condicional, limitado e revogável, ficando sua execução sujeita à autorização prévia, supervisão contínua e controle integral da Diretoria Administrativa.</p>
+            <p>O presente acordo não estabelece vínculo permanente, podendo ser encerrado por parte da Diretoria Administrativa a qualquer momento, sem necessidade de justificativa adicional.</p>
+            <p>Em caso de término, a Fundação reserva-se o direito de aplicar protocolos de neutralização informacional e segurança operacional, incluindo uso de agentes amnésticos, contenção de dados e quaisquer medidas necessárias para preservação da integridade institucional.</p>
+        </div>
+
+        <div class="signature-section">
+            <div class="org-name">Fundação SCP</div>
+            <div class="role">Alto Comando Administrativo</div>
+            <img src="assinaturadocara.png" alt="Assinatura" class="signature-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <div style="display:none; font-size:13px; color:#888; margin:10px 0; font-style:italic;">[Imagem de assinatura não encontrada — verifique o nome do arquivo]</div>
+            <div class="signed-by">Assinado: Vodrakh, Diretor do Sítio</div>
+        </div>
+
+        <div class="footer-line">
+            <p>Documento Classificado — Diretoria Administrativa — Fundação SCP</p>
+        </div>
+    </div>
+</body>
+</html>
